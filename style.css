@@ -1,0 +1,197 @@
+/* Общие стили */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #111;
+    color: #fff;
+    width: 100%;
+    min-height: 100vh;
+}
+
+.grad {
+  background:
+    linear-gradient(
+      to top,
+      rgba(0, 0, 0, 0.982),
+      rgba(17, 18, 18, 0.5),
+      rgba(0, 0, 0, 0.01)
+    ),
+    url('./snapedit_1756495035603\ 1.jpg') ;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+
+  padding-bottom: 50px;
+}
+
+/* Шапка */
+header {
+    width: 90%;
+    max-width: 1200px;
+    height: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    background: #0000004d;
+    border-radius: 20px;
+    margin: 20px auto;
+    backdrop-filter: blur(11px);
+   
+}
+
+.logo {
+    font-size: 24px;
+    
+}
+
+.nav a {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.nav a.active {
+    background-color: rgb(226, 226, 47);
+    color: black;
+    padding: 5px 15px;
+    border-radius: 5px;
+}
+
+
+.book-btn {
+    background: #4a6bef;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+/* Главный заголовок */
+.sentr {
+max-width: 800px;
+    text-align: center;
+    margin:  100px auto 50px;
+
+}
+
+.sentr h1 {
+    font-size: 100px;
+    margin-bottom: 20px;
+    margin-left: 30px;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    
+}
+
+.sentr p {
+    font-size: 24px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+}
+.sentr span{
+  color: yellow;
+  font-weight: bold;
+}
+.bodys{
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+ max-width: 1200px;
+margin: 0 auto;
+padding: 40px 20px;
+
+ 
+  
+}
+/* Блок с карточками */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    width: 800px;
+    height: 352px;
+    border-radius: 10px;
+    border: 0px solid rgba(7, 7, 19, 0.733);
+    box-shadow: 3px 3px 1px 0px rgba(28, 28, 120, 0.23);
+    background-color: #0e090900;
+    backdrop-filter: blur(10px);
+  
+    gap: 20px;
+    flex-wrap: wrap;
+ 
+
+}
+
+.content_one, .content_two, .content_three, .content_four {
+   
+   backdrop-filter: blur(9px);
+   border-radius: 15px;
+   padding: 15px;
+   text-align: center;
+ 
+ 
+  
+} 
+
+.content_one:hover, .content_two:hover, .content_three:hover, .content_four:hover {
+    transform: translateY(-2px);
+}
+
+.content_one img,.content_two img,.content_three img,.content_four img {
+    width: 150px;
+    height: 200px;
+   object-fit: cover;
+    border-radius: 15px;
+  border: 3px solid rgb(2, 80, 2);
+    margin-bottom: 15px;
+    margin-top: 40px;
+}
+
+.hero p {
+position: absolute;
+      bottom: 40px;
+      left: 20px;
+      color: white;
+      font-size: 20px;
+      font-family: sans-serif;
+      text-shadow: 1px 1px 5px black; 
+      line-height: 1.4;
+}
+
+/* Боковая панель  */
+.man{
+  margin-top: -330px;
+  margin-left: 1300px;
+}
+
+.man img {
+    width: 350px;
+    height: 450px;
+    object-fit: cover;
+   
+ 
+}
+
+.crysh{
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.9),
+      rgba(62, 73, 71, 0.73),
+      rgba(0, 0, 0, 0.105)
+    ),
+    url('./17aea68b2cc574e7b19c500c76dafef7c4312152.jpg') center/cover no-repeat;
+ 
+}
+.card_active img{
+ margin-top: 100px;
+ margin-left: 171px;
+}
